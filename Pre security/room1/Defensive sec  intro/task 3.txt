@@ -1,0 +1,20 @@
+Here's where it gets even more interesting. In Cyber security, it's important to have an open mindset.
+Thinking about how a hacker works can help us in our defence.
+
+Hackers can be aggressive, sneaky, or both. From quickly trying many ways to break into an organisation 
+  to confuse the defenders, to being careful, quiet, and waiting for the right time to strike.
+
+Let's see what the hackers are trying to do by clicking "Investigate" in the Security Dashboard.
+
+You'll need to...
+1. Click the "Investigate" button on the Security Dashboard.
+2. Look at the pages the Hacker has tried to visit.
+3. Find the most recent page that the hacker has found.
+Why you're doing this
+By understanding the things that a hacker is after, and how they think, can help us better understand what to defend.
+
+Answer the questions below
+What is the latest URL the hacker found?
+
+https:// fakebank.thm/admin
+
