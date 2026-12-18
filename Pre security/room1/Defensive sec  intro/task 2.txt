@@ -1,0 +1,19 @@
+Something Looks Wrong...
+
+Let's get right into the action and have you experience a real security dashboard, 
+like a defender would use. Click the green "View Site" button below to launch the dashboard.
+
+These security dashboards contain all sorts of information. Defenders call these alerts, and can tell the defender 
+what is happening on the company computers. The skill of a good defender is being able to recognise the 
+important alert out of the noisy ones.
+
+
+You'll need to...
+1. Look at the Security Dashboard on the right.
+2. Review the recent alerts on the dashboard.
+3. Find the alert that looks the most suspicious - a hacker has just triggered one. 
+
+Answer the questions below
+What IP address is the attack coming from?
+
+32.122.195.63 /
